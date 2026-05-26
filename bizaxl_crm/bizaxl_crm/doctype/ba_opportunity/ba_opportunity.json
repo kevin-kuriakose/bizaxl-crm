@@ -1,0 +1,39 @@
+{
+    "name": "BA Opportunity",
+    "doctype": "DocType",
+    "module": "BizAxl CRM",
+    "autoname": "naming_series:",
+    "naming_series": "OPP-.YYYY.-",
+    "title_field": "customer_name",
+    "search_fields": "customer_name,status,opportunity_type",
+    "fields": [
+        {"fieldname": "naming_series", "fieldtype": "Select", "options": "OPP-.YYYY.-"},
+        {"fieldname": "opportunity_from", "fieldtype": "Select", "label": "Opportunity From",
+         "options": "Lead\nCustomer", "default": "Lead", "reqd": 1},
+        {"fieldname": "lead", "fieldtype": "Link", "label": "Lead", "options": "BA Lead"},
+        {"fieldname": "customer", "fieldtype": "Link", "label": "Customer", "options": "BA Customer"},
+        {"fieldname": "customer_name", "fieldtype": "Data", "label": "Name", "in_list_view": 1},
+        {"fieldname": "col1", "fieldtype": "Column Break"},
+        {"fieldname": "status", "fieldtype": "Select", "label": "Status",
+         "options": "Open\nQuotation\nNeed Analysis\nValue Proposition\nIdentifying Decision Makers\nPerception Analysis\nProposal/Price Quote\nNegotiation/Review\nClosed Won\nClosed Lost",
+         "default": "Open", "in_list_view": 1},
+        {"fieldname": "opportunity_type", "fieldtype": "Select", "label": "Type",
+         "options": "Sales\nSupport\nMaintenance", "default": "Sales", "in_list_view": 1},
+        {"fieldname": "transaction_date", "fieldtype": "Date", "label": "Date", "default": "Today", "in_list_view": 1},
+        {"fieldname": "close_date", "fieldtype": "Date", "label": "Expected Close"},
+        {"fieldname": "campaign", "fieldtype": "Link", "label": "Campaign", "options": "BA Campaign"},
+        {"fieldname": "opportunity_owner", "fieldtype": "Link", "label": "Owner", "options": "User"},
+        {"fieldname": "sec_items", "fieldtype": "Section Break", "label": "Items"},
+        {"fieldname": "items", "fieldtype": "Table", "label": "Items", "options": "BA Opportunity Item"},
+        {"fieldname": "opportunity_amount", "fieldtype": "Currency", "label": "Amount", "read_only": 1, "in_list_view": 1},
+        {"fieldname": "probability", "fieldtype": "Percent", "label": "Probability %", "default": "50"},
+        {"fieldname": "weighted_amount", "fieldtype": "Currency", "label": "Weighted Amount", "read_only": 1},
+        {"fieldname": "lost_reason", "fieldtype": "Data", "label": "Lost Reason"},
+        {"fieldname": "notes", "fieldtype": "Text", "label": "Notes"}
+    ],
+    "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+        {"role": "Sales Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales User", "read": 1, "write": 1, "create": 1}
+    ]
+}

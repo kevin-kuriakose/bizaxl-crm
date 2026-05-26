@@ -1,0 +1,42 @@
+{
+    "name": "BA Lead",
+    "doctype": "DocType",
+    "module": "BizAxl CRM",
+    "autoname": "naming_series:",
+    "naming_series": "LEAD-.YYYY.-",
+    "title_field": "lead_name",
+    "search_fields": "lead_name,email,mobile,company_name",
+    "fields": [
+        {"fieldname": "naming_series", "fieldtype": "Select", "options": "LEAD-.YYYY.-"},
+        {"fieldname": "lead_name", "fieldtype": "Data", "label": "Full Name", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "status", "fieldtype": "Select", "label": "Status",
+         "options": "New\nOpen\nWorking\nNurturing\nQualified\nUnqualified\nJunk\nConverted",
+         "default": "New", "in_list_view": 1},
+        {"fieldname": "col1", "fieldtype": "Column Break"},
+        {"fieldname": "company_name", "fieldtype": "Data", "label": "Company", "in_list_view": 1},
+        {"fieldname": "email", "fieldtype": "Data", "label": "Email", "options": "Email"},
+        {"fieldname": "mobile", "fieldtype": "Data", "label": "Mobile", "in_list_view": 1},
+        {"fieldname": "phone", "fieldtype": "Data", "label": "Phone"},
+        {"fieldname": "sec_lead", "fieldtype": "Section Break", "label": "Lead Details"},
+        {"fieldname": "source", "fieldtype": "Select", "label": "Lead Source",
+         "options": "\nCold Call\nExisting Customer\nSelf Generated\nAdvertisement\nEmployee Referral\nExternal Referral\nWebsite\nCampaign\nOther"},
+        {"fieldname": "campaign", "fieldtype": "Link", "label": "Campaign", "options": "BA Campaign"},
+        {"fieldname": "industry", "fieldtype": "Data", "label": "Industry"},
+        {"fieldname": "territory", "fieldtype": "Data", "label": "Territory"},
+        {"fieldname": "lead_owner", "fieldtype": "Link", "label": "Lead Owner", "options": "User"},
+        {"fieldname": "sec_qual", "fieldtype": "Section Break", "label": "Qualification"},
+        {"fieldname": "annual_revenue", "fieldtype": "Currency", "label": "Annual Revenue"},
+        {"fieldname": "no_of_employees", "fieldtype": "Select", "label": "No of Employees",
+         "options": "\n1-10\n11-50\n51-200\n201-500\n501+"},
+        {"fieldname": "rating", "fieldtype": "Select", "label": "Rating",
+         "options": "\nHot\nWarm\nCold"},
+        {"fieldname": "converted", "fieldtype": "Check", "label": "Converted"},
+        {"fieldname": "customer", "fieldtype": "Link", "label": "Converted Customer", "options": "BA Customer"},
+        {"fieldname": "notes", "fieldtype": "Text", "label": "Notes"}
+    ],
+    "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+        {"role": "Sales Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales User", "read": 1, "write": 1, "create": 1}
+    ]
+}

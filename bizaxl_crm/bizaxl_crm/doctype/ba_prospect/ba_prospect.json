@@ -1,0 +1,25 @@
+{
+    "name": "BA Prospect",
+    "doctype": "DocType",
+    "module": "BizAxl CRM",
+    "autoname": "naming_series:",
+    "naming_series": "PROS-.YYYY.-",
+    "title_field": "company_name",
+    "fields": [
+        {"fieldname": "company_name", "fieldtype": "Data", "label": "Company Name", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "industry", "fieldtype": "Data", "label": "Industry", "in_list_view": 1},
+        {"fieldname": "website", "fieldtype": "Data", "label": "Website"},
+        {"fieldname": "col1", "fieldtype": "Column Break"},
+        {"fieldname": "prospect_owner", "fieldtype": "Link", "label": "Owner", "options": "User"},
+        {"fieldname": "annual_revenue", "fieldtype": "Currency", "label": "Annual Revenue"},
+        {"fieldname": "no_of_employees", "fieldtype": "Select", "label": "Employees",
+         "options": "\n1-10\n11-50\n51-200\n201-500\n501+"},
+        {"fieldname": "territory", "fieldtype": "Data", "label": "Territory"},
+        {"fieldname": "notes", "fieldtype": "Text", "label": "Notes"}
+    ],
+    "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales User", "read": 1, "write": 1, "create": 1}
+    ]
+}

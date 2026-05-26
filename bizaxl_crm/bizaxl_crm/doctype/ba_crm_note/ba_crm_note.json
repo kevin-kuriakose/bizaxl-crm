@@ -1,0 +1,23 @@
+{
+    "name": "BA CRM Note",
+    "doctype": "DocType",
+    "module": "BizAxl CRM",
+    "autoname": "naming_series:",
+    "naming_series": "NOTE-.YYYY.-",
+    "fields": [
+        {"fieldname": "reference_type", "fieldtype": "Select", "label": "Reference Type",
+         "options": "BA Lead\nBA Opportunity\nBA Customer\nBA Prospect", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "reference_name", "fieldtype": "Dynamic Link", "label": "Reference",
+         "options": "reference_type", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "date", "fieldtype": "Date", "label": "Date", "default": "Today", "in_list_view": 1},
+        {"fieldname": "note_type", "fieldtype": "Select", "label": "Type",
+         "options": "Call\nEmail\nMeeting\nNote\nFollow Up", "in_list_view": 1},
+        {"fieldname": "note", "fieldtype": "Text Editor", "label": "Note", "reqd": 1},
+        {"fieldname": "next_follow_up", "fieldtype": "Date", "label": "Next Follow Up"}
+    ],
+    "permissions": [
+        {"role": "System Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales Manager", "read": 1, "write": 1, "create": 1},
+        {"role": "Sales User", "read": 1, "write": 1, "create": 1}
+    ]
+}

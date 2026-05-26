@@ -1,0 +1,8 @@
+{
+    "app_name": "bizaxl_crm",
+    "display_name": "BizAxl CRM",
+    "description": "CRM & Lead management",
+    "show_modules": ["BizAxl CRM"],
+    "hide_modules": [],
+    "optional_modules": []
+}
