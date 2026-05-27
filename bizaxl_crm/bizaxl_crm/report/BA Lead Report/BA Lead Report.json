@@ -1,0 +1,11 @@
+{
+ "add_total_row": 1,
+ "disabled": 0,
+ "doctype": "Report",
+ "is_standard": "Yes",
+ "module": "BizAxl CRM",
+ "name": "BA Lead Report",
+ "ref_doctype": "BA Lead",
+ "report_name": "BA Lead Report",
+ "report_type": "Script Report"
+}
