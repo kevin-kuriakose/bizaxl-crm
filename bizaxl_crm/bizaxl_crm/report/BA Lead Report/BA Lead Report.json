@@ -7,5 +7,37 @@
  "name": "BA Lead Report",
  "ref_doctype": "BA Lead",
  "report_name": "BA Lead Report",
- "report_type": "Script Report"
+ "report_type": "Script Report",
+ "filters": [
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "\nOpen\nConverted\nDo Not Contact"
+  },
+  {
+   "fieldname": "lead_owner",
+   "label": "Lead Owner",
+   "fieldtype": "Link",
+   "options": "User"
+  }
+ ],
+ "columns": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "HR Manager"
+  },
+  {
+   "role": "HR User"
+  }
+ ]
 }
